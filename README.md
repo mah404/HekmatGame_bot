@@ -13,7 +13,7 @@
 
 برای استفاده از حکمت گیم وارد ربات تلگرام شوید:
 
-[ورود به HekmatGame Bot](https://t.me/HekmatGameBot)
+[ورود به HekmatGame Bot(https://t.me/HekmatGame_bot)
 
 ## چه کارهایی می‌توانید انجام دهید؟
 
@@ -57,7 +57,6 @@
 
 ## لینک‌ها
 
-- [ورود به ربات تلگرام](https://t.me/HekmatGameBot)
 - [صفحه فرود حکمت گیم](https://hekmatgame.vercel.app)
 
 ---
